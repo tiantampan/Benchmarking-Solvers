@@ -1,0 +1,10 @@
+config,C,f1,n_features,n_iter
+legacy_tokens_tfidf_all_records,5,0.9247256549678695,552969,87
+legacy_tokens_tfidf_all_records,50,0.9342947130717271,552969,256
+legacy_tokens_tfidf_all_records,60,0.9334813728017131,552969,194
+fixed_tokens_tfidf_all_records,5,0.9286310020254974,549964,56
+fixed_tokens_tfidf_all_records,50,0.9438719796692279,549964,266
+fixed_tokens_tfidf_all_records,60,0.9440746995132612,549964,240
+fixed_tokens_tfidf_train_only (main),5,0.938924012883216,539214,155
+fixed_tokens_tfidf_train_only (main),50,0.9443030929474437,539214,282
+fixed_tokens_tfidf_train_only (main),60,0.9413612773657315,539214,150

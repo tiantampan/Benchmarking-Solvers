@@ -1,0 +1,268 @@
+{
+  "finished": "2026-12-19 07:26:46",
+  "env": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "psutil": "5.9.5",
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "cpu_count": 2,
+    "ram_total_gb": 13.61,
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "threadpools_before_limit": [
+      {
+        "api": "openblas",
+        "num_threads": 1
+      },
+      {
+        "api": "openblas",
+        "num_threads": 2
+      },
+      {
+        "api": "openmp",
+        "num_threads": 1
+      }
+    ],
+    "threadpools": [
+      {
+        "api": "openblas",
+        "num_threads": 1
+      },
+      {
+        "api": "openblas",
+        "num_threads": 1
+      },
+      {
+        "api": "openmp",
+        "num_threads": 1
+      }
+    ],
+    "thread_limit_method": "environment variables + threadpoolctl.threadpool_limits(limits=1)"
+  },
+  "data": {
+    "n": 1000000,
+    "class_counts": [
+      500000,
+      500000
+    ],
+    "swapped_rows_fixed": 0,
+    "exact_duplicate_rows": 42130,
+    "texts_with_conflicting_labels": 2803,
+    "data_file_sha256": "75e78865d61bff4067ee1ddc49f7752e432b177d993b714bdd33a908c775004a",
+    "nltk_stopwords": {
+      "n": 198,
+      "sha256": "97f4fd27ecb1ef242e68e83c16b1f7a903d78a42eb719f6c1e7f40d313e97443"
+    },
+    "n_train": 950000,
+    "n_test": 50000,
+    "n_features": 539214,
+    "nnz_train": 34650609,
+    "nnz_per_row_train": 36.474325263157894,
+    "density_pct_train": 0.006764350566409235,
+    "sparsity_pct_train": 99.99323564943359,
+    "train_class_counts": [
+      475000,
+      475000
+    ],
+    "test_class_counts": [
+      25000,
+      25000
+    ],
+    "tfidf_params": {
+      "analyzer": "word",
+      "binary": "False",
+      "decode_error": "strict",
+      "dtype": "<class 'numpy.float64'>",
+      "encoding": "utf-8",
+      "input": "content",
+      "lowercase": "True",
+      "max_df": "1.0",
+      "max_features": "None",
+      "min_df": "1",
+      "ngram_range": "(1, 2)",
+      "norm": "l2",
+      "preprocessor": "None",
+      "smooth_idf": "True",
+      "stop_words": "None",
+      "strip_accents": "None",
+      "sublinear_tf": "False",
+      "token_pattern": "(?u)\\b\\w\\w+\\b",
+      "tokenizer": "None",
+      "use_idf": "True",
+      "vocabulary": "None"
+    },
+    "exact_duplicate_text_shared_train_test": 3024,
+    "max_squared_row_norm": {
+      "float64": 1.0000000000000036,
+      "float32": 1.000001311302185
+    },
+    "float32_cast_max_abs_error": 2.9800169332183657e-08,
+    "matrix_gb": {
+      "float64": 0.419607312,
+      "float32": 0.281004876
+    }
+  },
+  "config": {
+    "SEED": 42,
+    "TEST_SIZE": 0.05,
+    "C_LIST": [
+      5,
+      50,
+      60
+    ],
+    "SOLVERS": [
+      "lbfgs",
+      "liblinear",
+      "sag",
+      "saga"
+    ],
+    "PRECISIONS": [
+      "float64",
+      "float32"
+    ],
+    "TOL": 5e-05,
+    "MAX_ITER": 2000,
+    "CLASS_WEIGHT": "balanced",
+    "N_REPEATS": 5,
+    "REF_TOL": 1e-10,
+    "REF_MAX_ITER": 5000,
+    "RUN": {
+      "dtype_check": true,
+      "tol_ladder": true,
+      "uncapped": true,
+      "c_sweep": true,
+      "preprocessing": true,
+      "leakage": true,
+      "dedup": true,
+      "group_split": true,
+      "memory": true,
+      "threads": true,
+      "traj_f64": true,
+      "step_diag": true,
+      "traj_f32": true
+    },
+    "LADDER_TOLS": [
+      1e-06,
+      1e-08
+    ],
+    "LADDER_REPEATS": 5,
+    "UNCAPPED_MAX_ITER": 1000000,
+    "CSWEEP_C": [
+      0.5,
+      1,
+      2,
+      5,
+      10,
+      20,
+      50,
+      60,
+      100,
+      200
+    ],
+    "CSWEEP_VAL_FRAC": 0.05,
+    "GROUP_PRECISIONS": [
+      "float64",
+      "float32"
+    ],
+    "GROUP_REF": false,
+    "MEM_REPEATS": 5,
+    "MEM_STOCH_EPOCHS": 10,
+    "THREAD_LIST": [
+      1,
+      2
+    ],
+    "THREAD_REPEATS": 5,
+    "THREAD_CHECK_C": 5,
+    "THREAD_CHECK_EPOCHS": 20,
+    "TRAJ64_CHUNK": 10,
+    "TRAJ64_MAX_EPOCHS": 1000,
+    "TRAJ64_STOP_GAP": 1e-06,
+    "TRAJ64_SEEDS": 5,
+    "STEP_DIAG_C": 50,
+    "STEP_DIAG_CHUNK": 50,
+    "STEP_DIAG_GRID": [
+      [
+        "saga",
+        "float64",
+        1.0,
+        200
+      ],
+      [
+        "saga",
+        "float32",
+        0.5,
+        200
+      ],
+      [
+        "saga",
+        "float32",
+        0.25,
+        200
+      ],
+      [
+        "sag",
+        "float64",
+        1.0,
+        300
+      ]
+    ],
+    "TRAJ32_CHUNK": 50,
+    "TRAJ32_STOP_GAP": 1e-05,
+    "TRAJ32_WORSEN": [
+      3,
+      0.01
+    ],
+    "TRAJ32_PLATEAU": [
+      10,
+      1e-06
+    ],
+    "TRAJ32_BUDGET_S": {
+      "0": 86400,
+      "1": 3600,
+      "2": 3600
+    },
+    "N_BOOT": 1000,
+    "FIG_DPI": 600
+  },
+  "sag_solver_api": {
+    "sag/float32": [
+      "01",
+      "col"
+    ],
+    "saga/float32": [
+      "01",
+      "col"
+    ]
+  },
+  "F_star": {
+    "5": 0.16021251155085034,
+    "50": 0.0910120916897192,
+    "60": 0.08706541104553954
+  },
+  "rows_per_scenario": {
+    "MAIN": 120,
+    "MEM": 120,
+    "THREADS": 60,
+    "LADDER": 30,
+    "TRAJ64": 30,
+    "GROUP": 24,
+    "TRAJ32": 18,
+    "DEDUP": 18,
+    "UNCAP": 12,
+    "CSWEEP": 10,
+    "PREP": 6,
+    "STEPDIAG": 4,
+    "REF": 3
+  },
+  "n_rows": 455,
+  "results_sha256": "603f0afb9b74593e2092a4bde22273f3fbec6f11c6c6ee30d7eccfc7f8e1e04e"
+}

@@ -1,0 +1,4 @@
+config,5,50,60
+fixed_tokens_tfidf_all_records,92.86,94.39,94.41
+fixed_tokens_tfidf_train_only (main),93.89,94.43,94.14
+legacy_tokens_tfidf_all_records,92.47,93.43,93.35

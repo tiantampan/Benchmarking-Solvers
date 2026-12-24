@@ -1,0 +1,5 @@
+solver,coef_dtype_float32_input,max_abs_coef_diff_vs_upcast_input,identical_to_float64_upcast
+lbfgs,float64,0.0,True
+liblinear,float64,0.0,True
+sag,float32,0.0038695080962032335,False
+saga,float32,0.0038217832409230823,False

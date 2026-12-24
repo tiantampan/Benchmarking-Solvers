@@ -1,0 +1,13 @@
+input,solver,C,n_iter_capped,n_iter_uncapped,abs_objective_diff,converged_uncapped
+float64,lbfgs,5,155,155,0.00e+00,True
+float64,liblinear,5,8,8,0.00e+00,True
+float64,lbfgs,50,282,282,0.00e+00,True
+float64,liblinear,50,58,58,0.00e+00,True
+float64,lbfgs,60,150,150,0.00e+00,True
+float64,liblinear,60,52,52,0.00e+00,True
+float32,lbfgs,5,194,194,0.00e+00,True
+float32,liblinear,5,8,8,0.00e+00,True
+float32,lbfgs,50,177,177,0.00e+00,True
+float32,liblinear,50,60,60,0.00e+00,True
+float32,lbfgs,60,187,187,0.00e+00,True
+float32,liblinear,60,56,56,0.00e+00,True

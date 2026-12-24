@@ -1,0 +1,25 @@
+Input,Solver,C,F1 seen (%),F1 unseen (%),Δ (pp)
+float64,lbfgs,5,95.55,87.84,+7.71
+float64,liblinear,5,95.79,87.80,+8.00
+float64,sag,5,95.79,87.80,+8.00
+float64,saga,5,95.79,87.80,+8.00
+float64,lbfgs,50,96.43,87.09,+9.34
+float64,liblinear,50,96.81,87.34,+9.46
+float64,sag,50,96.81,87.34,+9.46
+float64,saga,50,96.81,87.34,+9.46
+float64,lbfgs,60,96.00,87.30,+8.70
+float64,liblinear,60,96.84,87.35,+9.49
+float64,sag,60,96.84,87.34,+9.50
+float64,saga,60,96.84,87.34,+9.50
+float32,lbfgs,5,95.60,87.72,+7.88
+float32,liblinear,5,95.79,87.80,+8.00
+float32,sag,5,95.79,87.78,+8.01
+float32,saga,5,95.56,87.67,+7.89
+float32,lbfgs,50,95.91,87.41,+8.50
+float32,liblinear,50,96.81,87.34,+9.46
+float32,sag,50,96.74,87.30,+9.44
+float32,saga,50,96.80,84.74,+12.06
+float32,lbfgs,60,96.10,87.28,+8.82
+float32,liblinear,60,96.84,87.35,+9.49
+float32,sag,60,96.74,87.30,+9.44
+float32,saga,60,96.80,84.74,+12.06

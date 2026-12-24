@@ -1,0 +1,22 @@
+Source,C,tol,"Time, s (mean ± SD, n)",Iter.,Converged,Rel. gap
+L-BFGS (main),5,5e-05,75.8 ± 0.5 (5),155,yes,1.73e-02
+L-BFGS (ladder),5,1e-06,260.4 ± 5.7 (5),495,yes,7.68e-06
+L-BFGS (ladder),5,1e-08,501.0 ± 11.8 (5),951,yes,1.93e-09
+"L-BFGS (reference, defines F*)",5,1e-10,537.2 (1),"1,136",yes,0.00e+00
+liblinear (main),5,5e-05,115.8 ± 2.6 (5),8,yes,6.57e-09
+SAG (main),5,5e-05,57.4 ± 2.0 (5),30,yes,3.34e-10
+SAGA (main),5,5e-05,92.3 ± 1.5 (5),45,yes,1.52e-08
+L-BFGS (main),50,5e-05,134.4 ± 2.8 (5),282,yes,1.03e-01
+L-BFGS (ladder),50,1e-06,519.7 ± 13.2 (5),"1,016",yes,1.19e-04
+L-BFGS (ladder),50,1e-08,"1,042.1 ± 23.6 (5)","2,055",yes,1.72e-08
+"L-BFGS (reference, defines F*)",50,1e-10,"1,291.9 (1)","2,650",yes,0.00e+00
+liblinear (main),50,5e-05,458.1 ± 5.6 (5),58,yes,1.07e-07
+SAG (main),50,5e-05,266.3 ± 2.3 (5),141,yes,3.09e-08
+SAGA (main),50,5e-05,514.2 ± 3.0 (5),256,yes,1.08e-07
+L-BFGS (main),60,5e-05,71.1 ± 0.6 (5),150,yes,2.30e-01
+L-BFGS (ladder),60,1e-06,552.2 ± 10.5 (5),"1,091",yes,9.47e-05
+L-BFGS (ladder),60,1e-08,"1,177.0 ± 7.5 (5)","2,319",yes,8.85e-09
+"L-BFGS (reference, defines F*)",60,1e-10,"1,347.2 (1)","2,832",yes,0.00e+00
+liblinear (main),60,5e-05,487.9 ± 5.9 (5),52,yes,6.22e-09
+SAG (main),60,5e-05,308.0 ± 4.8 (5),162,yes,4.49e-08
+SAGA (main),60,5e-05,579.7 ± 7.2 (5),289,yes,1.81e-07

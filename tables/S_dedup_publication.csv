@@ -1,0 +1,19 @@
+Configuration,Solver,C,Train n,Test n,F1 (%),Bal. acc. (%),Δ F1 vs main (pp)
+DA_dedup_train,lbfgs,5,"911,150","50,000",93.18,93.14,-0.72
+DA_dedup_train,liblinear,5,"911,150","50,000",94.04,94.01,-0.03
+DA_dedup_train,lbfgs,50,"911,150","50,000",94.27,94.24,-0.16
+DA_dedup_train,liblinear,50,"911,150","50,000",94.77,94.74,-0.01
+DA_dedup_train,lbfgs,60,"911,150","50,000",93.94,93.91,-0.20
+DA_dedup_train,liblinear,60,"911,150","50,000",94.76,94.73,-0.05
+DB_no_train_test_overlap,lbfgs,5,"911,150","46,720",93.49,93.40,-0.40
+DB_no_train_test_overlap,liblinear,5,"911,150","46,720",94.38,94.30,+0.31
+DB_no_train_test_overlap,lbfgs,50,"911,150","46,720",94.62,94.55,+0.19
+DB_no_train_test_overlap,liblinear,50,"911,150","46,720",95.14,95.07,+0.36
+DB_no_train_test_overlap,lbfgs,60,"911,150","46,720",94.25,94.18,+0.12
+DB_no_train_test_overlap,liblinear,60,"911,150","46,720",95.13,95.07,+0.32
+DC_no_label_conflict,lbfgs,5,"908,349","46,718",94.19,94.12,+0.30
+DC_no_label_conflict,liblinear,5,"908,349","46,718",94.36,94.29,+0.29
+DC_no_label_conflict,lbfgs,50,"908,349","46,718",94.53,94.46,+0.10
+DC_no_label_conflict,liblinear,50,"908,349","46,718",95.13,95.07,+0.36
+DC_no_label_conflict,lbfgs,60,"908,349","46,718",94.65,94.58,+0.51
+DC_no_label_conflict,liblinear,60,"908,349","46,718",95.13,95.06,+0.32

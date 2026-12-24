@@ -1,0 +1,5 @@
+Solver,Input,C,Seed,Step ×,Epochs,Fit time (s),Stop,Best gap,Final gap,F1 final (%),Time to gap ≤0.01 (s),Time to gap ≤0.001 (s),Time to gap ≤0.0001 (s),Time to gap ≤1e-05 (s),Time to gap ≤1e-06 (s)
+saga,float64,50,42,1.0,200,438,epoch_budget,1.29e-06,1.29e-06,94.77,111,219,327,438,>438
+saga,float32,50,42,0.5,200,422,epoch_budget,1.39e-02,2.40e-01,94.73,>422,>422,>422,>422,>422
+saga,float32,50,42,0.25,200,422,epoch_budget,1.35e-02,6.83e-02,94.77,>422,>422,>422,>422,>422
+sag,float64,50,42,1.0,140,286,tol,3.20e-08,3.20e-08,94.78,105,105,205,205,286

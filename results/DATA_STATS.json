@@ -1,0 +1,63 @@
+{
+  "n": 1000000,
+  "class_counts": [
+    500000,
+    500000
+  ],
+  "swapped_rows_fixed": 0,
+  "exact_duplicate_rows": 42130,
+  "texts_with_conflicting_labels": 2803,
+  "data_file_sha256": "75e78865d61bff4067ee1ddc49f7752e432b177d993b714bdd33a908c775004a",
+  "nltk_stopwords": {
+    "n": 198,
+    "sha256": "97f4fd27ecb1ef242e68e83c16b1f7a903d78a42eb719f6c1e7f40d313e97443"
+  },
+  "n_train": 950000,
+  "n_test": 50000,
+  "n_features": 539214,
+  "nnz_train": 34650609,
+  "nnz_per_row_train": 36.474325263157894,
+  "density_pct_train": 0.006764350566409235,
+  "sparsity_pct_train": 99.99323564943359,
+  "train_class_counts": [
+    475000,
+    475000
+  ],
+  "test_class_counts": [
+    25000,
+    25000
+  ],
+  "tfidf_params": {
+    "analyzer": "word",
+    "binary": "False",
+    "decode_error": "strict",
+    "dtype": "<class 'numpy.float64'>",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": "True",
+    "max_df": "1.0",
+    "max_features": "None",
+    "min_df": "1",
+    "ngram_range": "(1, 2)",
+    "norm": "l2",
+    "preprocessor": "None",
+    "smooth_idf": "True",
+    "stop_words": "None",
+    "strip_accents": "None",
+    "sublinear_tf": "False",
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "tokenizer": "None",
+    "use_idf": "True",
+    "vocabulary": "None"
+  },
+  "exact_duplicate_text_shared_train_test": 3024,
+  "max_squared_row_norm": {
+    "float64": 1.0000000000000036,
+    "float32": 1.000001311302185
+  },
+  "float32_cast_max_abs_error": 2.9800169332183657e-08,
+  "matrix_gb": {
+    "float64": 0.419607312,
+    "float32": 0.281004876
+  }
+}
