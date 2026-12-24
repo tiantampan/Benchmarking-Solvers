@@ -62,7 +62,7 @@ Research-Paper-Jutif-Benchmarking-Solvers/
 │   └── REF_float64_lbfgs_C<C>.npy   # predictions of the reference fits
 │
 └── figures/
-    ├── figure1_research_flow.png / .drawio / .py   # Figure 1
+    ├── figure1_research_flow.png    # Figure 1
     ├── fig_objective_vs_time.png / .pdf            # Figure 2
     └── fig_training_time, fig_iterations, fig_f1_bootstrap_ci, fig_peak_memory (.png/.pdf)
                                                     # additional figures, not in the manuscript
